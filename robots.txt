@@ -1,0 +1,5 @@
+# FlopDesk (Shop 02) — https://flopdesk-hq.github.io/
+User-agent: *
+Allow: /
+
+Sitemap: https://flopdesk-hq.github.io/sitemap.xml
